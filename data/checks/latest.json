@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:17:41Z",
+ "generated": "2026-12-01T06:33:21Z",
  "latest": {
   "pravo-rostov|russia/rostov/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2650,
     "source_in_scope": 2650
    },
-   "check_id": "ru-pravo-rostov-20261130T055054Z",
+   "check_id": "ru-pravo-rostov-20261201T060124Z",
    "commits": null,
    "corpus": "russia/rostov/acts",
    "error": null,
-   "finished": "2026-11-30T05:52:06Z",
+   "finished": "2026-12-01T06:02:38Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region61: 2650 law-type documents listed (every page read); 2650 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2650 law-type documents in block region61; newest published 2026-11-25",
    "source": "pravo-rostov",
-   "started": "2026-11-30T05:50:54Z",
+   "started": "2026-12-01T06:01:24Z",
    "unexplained": 0,
    "update": {
     "parts": []
