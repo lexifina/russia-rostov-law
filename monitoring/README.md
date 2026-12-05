@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Rostov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 05:53 UTC, Rostov Oblast: Official Internet Portal of Legal Information (region61): 17 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 06:10 UTC, Rostov Oblast: Official Internet Portal of Legal Information (region61): 17 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Rostov Oblast: Official Internet Portal of Legal Information (region61)](http://publication.pravo.gov.ru/documents/block/region61) | `zakony-<year>/` | daily | 2026-12-04 05:53 UTC | no change | watched |
+| [Rostov Oblast: Official Internet Portal of Legal Information (region61)](http://publication.pravo.gov.ru/documents/block/region61) | `zakony-<year>/` | daily | 2026-12-05 06:10 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 06:09](checks/2026-12.md#ru-pravo-rostov-20261205t060946z) | pravo-rostov | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 05:52](checks/2026-12.md#ru-pravo-rostov-20261204t055207z) | pravo-rostov | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:50](checks/2026-12.md#ru-pravo-rostov-20261203t055059z) | pravo-rostov | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 05:52](checks/2026-12.md#ru-pravo-rostov-20261202t055255z) | pravo-rostov | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
