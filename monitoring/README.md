@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Rostov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 15:06 UTC, Rostov Oblast: Official Internet Portal of Legal Information (region61): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-15 15:05 UTC, Rostov Oblast: Official Internet Portal of Legal Information (region61): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-15 15:05](checks/2026-12.md#ru-pravo-rostov-20261215t150539z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 14:05](checks/2026-12.md#ru-pravo-rostov-20261215t140550z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 13:05](checks/2026-12.md#ru-pravo-rostov-20261215t130536z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 12:05](checks/2026-12.md#ru-pravo-rostov-20261215t120535z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 11:05](checks/2026-12.md#ru-pravo-rostov-20261215t110535z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 10:30](checks/2026-12.md#ru-pravo-rostov-20261215t103045z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 09:05](checks/2026-12.md#ru-pravo-rostov-20261215t090528z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 05:13](checks/2026-12.md#ru-pravo-rostov-20261215t051303z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 15:06](checks/2026-12.md#ru-pravo-rostov-20261214t150624z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 14:06](checks/2026-12.md#ru-pravo-rostov-20261214t140646z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 13:06](checks/2026-12.md#ru-pravo-rostov-20261214t130604z) | pravo-rostov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
