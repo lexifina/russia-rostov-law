@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:11:25Z",
+ "generated": "2026-12-26T21:15:44Z",
  "latest": {
   "pravo-rostov|russia/rostov/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-rostov-20261222T150559Z",
+   "check_id": "ru-pravo-rostov-20261226T211040Z",
    "commits": null,
    "corpus": "russia/rostov/acts",
    "error": "RuntimeError: russia-rostov-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:06:00Z",
+   "finished": "2026-12-26T21:10:42Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-rostov",
-   "started": "2026-12-22T15:05:59Z",
+   "started": "2026-12-26T21:10:40Z",
    "unexplained": 0,
    "verify": null
   }
